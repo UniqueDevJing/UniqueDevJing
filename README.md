@@ -1,54 +1,115 @@
 <div align="center">
 
-# 胡景晟｜AI 应用开发工程师
+# OPEN SOURCE INDEX
 
-把模型能力做成可验证、可维护、能上线的业务系统。
+### 胡景晟 · AI 应用开发
+
+把模型能力接进真实业务，把复杂流程做成可以使用、验证和交付的产品。
+
+<a href="#项目索引">项目索引</a> · <a href="#工程方向">工程方向</a> · <a href="#文档入口">文档入口</a> · <a href="#在线体验">在线体验</a>
 
 </div>
 
-我关注的不是把接口接通，而是把角色、状态、权限、异常和数据流一起设计清楚：模型负责理解与生成，业务结果由后端规则、事务和人工确认控制。
+<br />
 
-## 主力项目
+<table>
+<tr>
+<td width="58%" valign="top">
 
-| 项目 | 一句话说明 | 重点能力 |
+## 当前在做
+
+我主要做 AI 应用和 Agent 工作流，关注的不只是模型输出，还包括角色权限、状态流转、工具调用、异常恢复和数据可追溯。
+
+目前维护两个主力项目：一个面向真实就医协同，一个面向会议资料与纪要协作。它们都从业务链路出发，再决定模型应该参与什么、什么时候交给确定性规则处理。
+
+</td>
+<td width="42%" valign="top">
+
+### 工作方式
+
+```text
+问题定义
+   ↓
+业务状态与数据边界
+   ↓
+Agent / API / 前端工作流
+   ↓
+测试、观测与上线
+```
+
+</td>
+</tr>
+</table>
+
+<br />
+
+## 项目索引
+
+### 01 · CareNexus
+
+**医院就诊与运营协同系统**
+
+患者从症状描述开始，经过风险分层、就诊方向、排班号源和预约确认，进入医生接诊与病历处理流程。项目重点是把模型建议放在可控边界内，让权限、状态和事务由服务端负责。
+
+`Java` `Spring Boot` `LangChain4j` `Vue 3` `MySQL`
+
+[仓库](https://github.com/UniqueDevJing/CareNexus/) · [在线体验](http://114.215.186.113/CareNexus/)
+
+<br />
+
+### 02 · MinutesTrace
+
+**会议资料与纪要协同工作台**
+
+从资料导入、异步处理、转写片段到证据链纪要、人工审批和正式导出，保留每条结论的来源与版本。项目重点是异步任务、Agent 状态流转、人工确认和失败恢复。
+
+`Python` `FastAPI` `LangGraph` `Vue 3` `SQLAlchemy`
+
+[仓库](https://github.com/UniqueDevJing/minutestrace/) · [在线体验](http://114.215.186.113/minutestrace/)
+
+<br />
+
+## 工程方向
+
+| 方向 | 我实际使用的技术与方法 |
+| --- | --- |
+| Agent 应用 | LangGraph、LangChain4j、多轮上下文、工具调用、状态机、失败重试 |
+| 后端服务 | Python、FastAPI、Java、Spring Boot、RESTful API、异步任务 |
+| 数据与一致性 | MySQL、SQLite、事务控制、权限校验、幂等与并发处理 |
+| 前端工作台 | Vue 3、TypeScript、Vite、响应式布局、SSE 进度更新 |
+| 交付验证 | 接口测试、浏览器回归、生产构建、Nginx、systemd、Linux |
+
+## 发布记录
+
+| 项目 | 最近一次可核验的工作 |
+| --- | --- |
+| CareNexus | 完成患者、医生、护士和管理端的响应式布局与内容遮挡修复；生产部署由 GitHub Actions 完成构建、浏览器回归和服务器激活。 |
+| MinutesTrace | 保持资料导入、异步处理、证据回溯、人工审批和导出的完整工作流，并提供接口与前端构建验证。 |
+
+## 文档入口
+
+- [CareNexus README](https://github.com/UniqueDevJing/CareNexus/blob/main/README.md) · [架构与业务说明](https://github.com/UniqueDevJing/CareNexus/tree/main/docs)
+- [MinutesTrace README](https://github.com/UniqueDevJing/minutestrace/blob/main/README.md)
+- [Mira](https://github.com/UniqueDevJing/Mira/) · [Triagent](https://github.com/UniqueDevJing/triagent/) · [CodeCanvas](https://github.com/UniqueDevJing/CodeCanvas/)
+
+## 在线体验
+
+两个演示环境均为公开演示数据，不包含真实患者、医生或会议资料。
+
+<details>
+<summary>查看演示入口与账号</summary>
+
+| 项目 | 地址 | 演示账号 |
 | --- | --- | --- |
-| [CareNexus](https://github.com/UniqueDevJing/CareNexus/) | 基于 LangChain4j + Spring Boot 的智能分诊就医系统 | 预问诊、风险拦截、预约并发控制、医生接诊、病历与运营观测 |
-| [MinutesTrace](https://github.com/UniqueDevJing/minutestrace/) | 基于 FastAPI + LangGraph 的智能会议助手 | 资料导入、异步转写、证据链纪要、Agent 自检、人工审批与行动项 |
+| CareNexus | [114.215.186.113/CareNexus](http://114.215.186.113/CareNexus/) | `patient / 123456` · `doctor / 123456` · `admin / 123456` |
+| MinutesTrace | [114.215.186.113/minutestrace](http://114.215.186.113/minutestrace/) | `demo / demo123456` · `admin / demo123456` |
 
-## 在线体验（仅演示）
+</details>
 
-演示环境使用独立的公开账号，不包含真实患者、医生或会议资料；生产环境账号和密钥不会写进仓库。
-
-- [CareNexus 在线体验](http://114.215.186.113/CareNexus/)：`patient / 123456`、`doctor / 123456`、`admin / 123456`
-- [MinutesTrace 在线体验](http://114.215.186.113/minutestrace/)：`demo / demo123456`、`admin / demo123456`
-
-## 我的工程方法
-
-- 先定义角色、状态和数据归属，再接入模型和工具。
-- 把高风险写入放在服务端：权限、预约、病历、审批和版本发布都由确定性逻辑控制。
-- 为结论保留来源：医疗项目追踪就诊链路，会议项目追踪转写片段和证据位置。
-- 对异常路径负责：超时、重试、幂等、并发竞争、断线恢复和失败后回滚都纳入测试。
-- 用接口测试、浏览器流程和生产构建验证“能运行”与“可交付”之间的差距。
-
-## 技术方向
-
-- **Agent 与模型应用**：Python、FastAPI、LangGraph、LangChain4j、提示词版本、工具调用、SSE、异步 Worker
-- **后端工程**：Spring Boot、Spring Security、SQLAlchemy、JDBC、事务、权限与状态机
-- **前端工程**：Vue 3、TypeScript、Vite、Vue Router、Element Plus、GSAP、响应式工作台
-- **数据与交付**：MySQL、SQLite、H2、Nginx、Docker Compose、systemd、Linux 部署
-
-## 其他项目
-
-- [Mira](https://github.com/UniqueDevJing/Mira/)：文档检索与可溯源问答系统。
-- [Triagent](https://github.com/UniqueDevJing/triagent/)：多角色任务协作与工具编排框架。
-- [CodeCanvas](https://github.com/UniqueDevJing/CodeCanvas/)：从需求到可运行页面的开发验证工作台。
-
-## 联系与交流
-
-欢迎交流智能应用落地、Agent 工作流、检索系统、业务状态设计和全栈交付。
+<br />
 
 <div align="center">
 
-[CareNexus](https://github.com/UniqueDevJing/CareNexus/) · [MinutesTrace](https://github.com/UniqueDevJing/minutestrace/) · [Mira](https://github.com/UniqueDevJing/Mira/) · [Triagent](https://github.com/UniqueDevJing/triagent/) · [CodeCanvas](https://github.com/UniqueDevJing/CodeCanvas/)
+[GitHub](https://github.com/UniqueDevJing) · [CareNexus](https://github.com/UniqueDevJing/CareNexus/) · [MinutesTrace](https://github.com/UniqueDevJing/minutestrace/)
 
 </div>
