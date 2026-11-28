@@ -1,73 +1,62 @@
 <div align="center">
 
+<img src="./assets/open-source-flow.svg" alt="从业务问题到可交付系统的工作流" width="100%" />
+
 # 胡景晟 · AI 应用开发
 
 把模型能力接进真实业务，把复杂流程做成可以使用、验证和交付的产品。
 
-`Python` `FastAPI` `LangGraph` `Java` `Spring Boot` `Vue 3` `MySQL`
-
-<a href="#关于我">关于我</a> · <a href="#项目索引">项目索引</a> · <a href="#工程方向">工程方向</a> · <a href="#在线体验">在线体验</a>
+<a href="https://github.com/UniqueDevJing/CareNexus">CareNexus</a> ·
+<a href="https://github.com/UniqueDevJing/minutestrace">MinutesTrace</a> ·
+<a href="https://github.com/UniqueDevJing">全部项目</a>
 
 </div>
 
 <br />
 
-## 关于我
+## 现在在做什么
 
-我主要做 AI 应用与 Agent 工作流，关注的不只是模型能不能回答，还包括：角色和权限是否清楚，业务状态是否完整，工具失败后能不能恢复，最终结果能不能被追溯。
-
-| 后端工程 | AI 应用工程 | 交付验证 |
-| --- | --- | --- |
-| Python、FastAPI、Java、Spring Boot、RESTful API、异步任务 | LangGraph、LangChain4j、RAG、工具调用、结构化输出、状态机 | 接口测试、浏览器回归、生产构建、Nginx、systemd、Linux |
-
-## Focus Console
+我关注 AI 应用与 Agent 工作流的工程落地：不只验证模型能否回答，还要把上下文、工具、业务状态、权限边界和失败恢复接起来，让结果可解释、可追踪、可交付。
 
 ```text
-> profile
-  role        : AI Application Developer
-  focus       : Agent workflows, backend services, product delivery
-  current     : CareNexus · MinutesTrace
-  principles  : clear states, controlled tools, traceable results
-  ship        : test locally → verify in browser → deploy with rollback
+focus  = agent workflows · backend services · product delivery
+method = clarify the state → constrain the tool → verify the result
+ship   = local test → browser regression → production verification
 ```
 
-<p align="center">
-  <img src="./assets/open-source-flow.svg" alt="Projects flow into releases and documentation" width="100%" />
-</p>
+## 两个主力项目
 
-## 项目索引
-
-### 01 · CareNexus
+### 01 · [CareNexus](https://github.com/UniqueDevJing/CareNexus)
 
 **医院就诊与运营协同系统**
 
-从症状描述、风险分层、就诊方向，到排班号源、预约确认、医生接诊和病历处理，打通患者、医生与运营侧的业务链路。模型负责理解与生成，权限、状态、事务和高风险规则由服务端控制。
+围绕真实就诊流程，串起症状描述、风险分层、科室匹配、排班号源、预约确认、医生接诊和病历处理。模型负责理解与生成，权限、状态、事务和高风险规则由服务端控制。
 
 `Java` `Spring Boot` `LangChain4j` `Vue 3` `MySQL`
 
 [仓库](https://github.com/UniqueDevJing/CareNexus/) · [在线体验](http://114.215.186.113/CareNexus/)
 
-### 02 · MinutesTrace
+### 02 · [MinutesTrace](https://github.com/UniqueDevJing/minutestrace)
 
 **会议资料与纪要协同工作台**
 
-从资料导入、异步处理、转写片段，到证据链纪要、人工审批、行动项和正式导出，保留结论来源与版本。项目重点是 Agent 状态流转、异步任务、人工确认和失败恢复。
+从资料导入、异步处理、转写片段，到证据链纪要、人工审批、行动项和正式导出，保留每条结论的来源与版本，避免“生成了但无法复核”。
 
 `Python` `FastAPI` `LangGraph` `Vue 3` `SQLAlchemy`
 
 [仓库](https://github.com/UniqueDevJing/minutestrace/) · [在线体验](http://114.215.186.113/minutestrace/)
 
-## 工程方向
+## 我的工程方法
 
-| 模块 | 技术与实践 |
+| 方向 | 具体实践 |
 | --- | --- |
 | Agent | LangGraph、LangChain4j、多轮上下文、工具调用、状态机、失败重试与防死循环 |
-| 后端 | Python、FastAPI、Java、Spring Boot、参数校验、权限与事务 |
+| 后端 | Python、FastAPI、Java、Spring Boot、RESTful API、参数校验、权限与事务 |
 | 数据 | MySQL、SQLite、SQLAlchemy、JDBC、幂等、并发控制 |
 | 前端 | Vue 3、TypeScript、Vite、响应式工作台、SSE 进度更新 |
 | 交付 | Git、Docker、Nginx、systemd、Linux、接口与浏览器回归 |
 
-## 开源项目
+## 其他开源项目
 
 | 项目 | 定位 | 入口 |
 | --- | --- | --- |
@@ -75,25 +64,18 @@
 | Triagent | 多角色任务协作与工具编排框架 | [GitHub](https://github.com/UniqueDevJing/triagent/) |
 | CodeCanvas | 从需求到可运行页面的开发验证工作台 | [GitHub](https://github.com/UniqueDevJing/CodeCanvas/) |
 
-## 发布记录
+## 发布与验证
 
-| 项目 | 当前可核验的交付内容 |
-| --- | --- |
-| CareNexus | 患者、医生、护士、管理端响应式工作台；GitHub Actions 完成后端测试、前端构建、浏览器回归和服务器激活。 |
-| MinutesTrace | 资料导入、异步处理、证据回溯、人工审批、版本管理和 Word/PDF 导出闭环。 |
-
-## 文档入口
-
-- [CareNexus README](https://github.com/UniqueDevJing/CareNexus/blob/main/README.md) · [项目文档](https://github.com/UniqueDevJing/CareNexus/tree/main/docs)
-- [MinutesTrace README](https://github.com/UniqueDevJing/minutestrace/blob/main/README.md)
-- [个人简历与作品集说明](https://github.com/UniqueDevJing/UniqueDevJing)
+- CareNexus：患者、医生、护士、管理端工作台；包含后端测试、前端构建、浏览器回归和服务器激活流程。
+- MinutesTrace：资料导入、异步处理、证据回溯、人工审批、版本管理和 Word/PDF 导出闭环。
+- 每次交付都保留可复现的构建、接口和浏览器验证入口。
 
 ## 在线体验
 
 公开演示环境只使用演示数据，不包含真实患者、医生或会议资料。
 
 <details>
-<summary>查看入口与演示账号</summary>
+<summary>查看演示入口</summary>
 
 | 项目 | 地址 | 演示账号 |
 | --- | --- | --- |

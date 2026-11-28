@@ -1,40 +1,47 @@
-<svg width="1200" height="236" viewBox="0 0 1200 236" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Open source delivery flow</title>
-  <desc id="desc">A quiet animated line connecting projects, releases and documentation</desc>
-  <rect x="1" y="1" width="1198" height="234" rx="18" fill="#F7F9F7" stroke="#DCE6E1" stroke-width="2"/>
-  <path d="M126 124H1074" stroke="#C6D7D1" stroke-width="2"/>
-  <path d="M126 124H1074" stroke="#2F7B72" stroke-width="4" stroke-linecap="round" stroke-dasharray="24 40" opacity="0.72">
-    <animate attributeName="stroke-dashoffset" from="0" to="-128" dur="6s" repeatCount="indefinite"/>
-  </path>
-  <path d="M126 124H1074" stroke="#D5A04A" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 84" opacity="0.9">
-    <animate attributeName="stroke-dashoffset" from="0" to="-86" dur="4.6s" repeatCount="indefinite"/>
-  </path>
-  <g>
-    <circle cx="168" cy="124" r="26" fill="#17383A"/>
-    <path d="M156 124H180M168 112V136" stroke="#F7F9F7" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="600" cy="124" r="26" fill="#2F7B72"/>
-    <path d="M588 124H612M600 112V136" stroke="#F7F9F7" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="1032" cy="124" r="26" fill="#D5A04A"/>
-    <path d="M1020 116H1044V132H1020V116ZM1024 112H1040" stroke="#17383A" stroke-width="2.5" stroke-linejoin="round"/>
-    <circle cx="168" cy="124" r="35" stroke="#2F7B72" stroke-width="2" opacity="0.18">
-      <animate attributeName="r" values="30;44;30" dur="3.8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.28;0;0.28" dur="3.8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="600" cy="124" r="35" stroke="#2F7B72" stroke-width="2" opacity="0.18">
-      <animate attributeName="r" values="30;44;30" dur="3.8s" begin="1.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.28;0;0.28" dur="3.8s" begin="1.2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1032" cy="124" r="35" stroke="#D5A04A" stroke-width="2" opacity="0.18">
-      <animate attributeName="r" values="30;44;30" dur="3.8s" begin="2.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.28;0;0.28" dur="3.8s" begin="2.4s" repeatCount="indefinite"/>
-    </circle>
+<svg width="1200" height="286" viewBox="0 0 1200 286" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">从业务问题到可交付系统的工作流</title>
+  <desc id="desc">CareNexus 与 MinutesTrace 沿着构建、验证、交付的路径连接起来</desc>
+  <rect width="1200" height="286" rx="18" fill="#F5F7F4"/>
+  <path d="M1 1H1199V285H1V1Z" stroke="#D7E2DC" stroke-width="2"/>
+
+  <g fill="#17383A" font-family="Arial, 'Microsoft YaHei', sans-serif">
+    <text x="62" y="58" font-size="12" font-weight="700" letter-spacing="2.6" fill="#2F7B72">OPEN SOURCE / DELIVERY NOTE</text>
+    <text x="62" y="104" font-size="29" font-weight="700">从业务问题到可交付系统</text>
+    <text x="62" y="137" font-size="15" fill="#60736F">先把状态说清楚，再让模型参与流程。</text>
   </g>
-  <g fill="#17383A" font-family="Arial, Helvetica, sans-serif">
-    <text x="168" y="70" text-anchor="middle" font-size="16" font-weight="700" letter-spacing="2">PROJECTS</text>
-    <text x="168" y="188" text-anchor="middle" font-size="14" fill="#60736F">build useful work</text>
-    <text x="600" y="70" text-anchor="middle" font-size="16" font-weight="700" letter-spacing="2">RELEASES</text>
-    <text x="600" y="188" text-anchor="middle" font-size="14" fill="#60736F">verify and ship</text>
-    <text x="1032" y="70" text-anchor="middle" font-size="16" font-weight="700" letter-spacing="2">DOCS</text>
-    <text x="1032" y="188" text-anchor="middle" font-size="14" fill="#60736F">leave a trail</text>
+
+  <g stroke="#C8D8D1" stroke-width="2">
+    <path d="M62 196H1138"/>
+    <path d="M62 217H360" opacity=".6"/>
+    <path d="M840 217H1138" opacity=".6"/>
+  </g>
+  <path d="M62 196H1138" stroke="#2F7B72" stroke-width="4" stroke-linecap="round" stroke-dasharray="28 54" opacity=".84">
+    <animate attributeName="stroke-dashoffset" from="0" to="-164" dur="7s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="62" cy="196" r="4" fill="#D5A04A">
+    <animate attributeName="cx" values="62;1138;62" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif">
+    <circle cx="222" cy="196" r="29" fill="#17383A"/>
+    <path d="M210 196H234M222 184V208" stroke="#F5F7F4" stroke-width="3" stroke-linecap="round"/>
+    <text x="222" y="244" text-anchor="middle" font-size="14" font-weight="700" fill="#17383A">CareNexus</text>
+    <text x="222" y="263" text-anchor="middle" font-size="12" fill="#60736F">真实业务</text>
+
+    <circle cx="600" cy="196" r="29" fill="#2F7B72"/>
+    <path d="M588 196H612M600 184V208" stroke="#F5F7F4" stroke-width="3" stroke-linecap="round"/>
+    <text x="600" y="244" text-anchor="middle" font-size="14" font-weight="700" fill="#17383A">MinutesTrace</text>
+    <text x="600" y="263" text-anchor="middle" font-size="12" fill="#60736F">证据链路</text>
+
+    <circle cx="978" cy="196" r="29" fill="#D5A04A"/>
+    <path d="M966 188H990V204H966V188ZM970 184H986" stroke="#17383A" stroke-width="2.5" stroke-linejoin="round"/>
+    <text x="978" y="244" text-anchor="middle" font-size="14" font-weight="700" fill="#17383A">Verify &amp; ship</text>
+    <text x="978" y="263" text-anchor="middle" font-size="12" fill="#60736F">可复现交付</text>
+  </g>
+
+  <g fill="#60736F" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="11">
+    <text x="193" y="161">01 / BUILD</text>
+    <text x="571" y="161">02 / VERIFY</text>
+    <text x="949" y="161">03 / SHIP</text>
   </g>
 </svg>
