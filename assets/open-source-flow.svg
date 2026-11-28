@@ -1,47 +1,78 @@
-<svg width="1200" height="286" viewBox="0 0 1200 286" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">从业务问题到可交付系统的工作流</title>
   <desc id="desc">CareNexus 与 MinutesTrace 沿着构建、验证、交付的路径连接起来</desc>
-  <rect width="1200" height="286" rx="18" fill="#F5F7F4"/>
-  <path d="M1 1H1199V285H1V1Z" stroke="#D7E2DC" stroke-width="2"/>
 
-  <g fill="#17383A" font-family="Arial, 'Microsoft YaHei', sans-serif">
-    <text x="62" y="58" font-size="12" font-weight="700" letter-spacing="2.6" fill="#2F7B72">OPEN SOURCE / DELIVERY NOTE</text>
-    <text x="62" y="104" font-size="29" font-weight="700">从业务问题到可交付系统</text>
-    <text x="62" y="137" font-size="15" fill="#60736F">先把状态说清楚，再让模型参与流程。</text>
-  </g>
+  <rect width="1200" height="320" rx="18" fill="#FBFAF7"/>
+  <path d="M1 1H1199V319H1V1Z" stroke="#DDD9D0" stroke-width="2"/>
 
-  <g stroke="#C8D8D1" stroke-width="2">
-    <path d="M62 196H1138"/>
-    <path d="M62 217H360" opacity=".6"/>
-    <path d="M840 217H1138" opacity=".6"/>
+  <!-- quiet drafting grid: the color lives in the work map, not in the chrome -->
+  <g stroke="#EAE6DE" stroke-width="1" opacity=".72">
+    <path d="M604 34V286"/>
+    <path d="M664 34V286"/>
+    <path d="M724 34V286"/>
+    <path d="M784 34V286"/>
+    <path d="M844 34V286"/>
+    <path d="M904 34V286"/>
+    <path d="M964 34V286"/>
+    <path d="M1024 34V286"/>
+    <path d="M1084 34V286"/>
+    <path d="M604 74H1138"/>
+    <path d="M604 134H1138"/>
+    <path d="M604 194H1138"/>
+    <path d="M604 254H1138"/>
   </g>
-  <path d="M62 196H1138" stroke="#2F7B72" stroke-width="4" stroke-linecap="round" stroke-dasharray="28 54" opacity=".84">
-    <animate attributeName="stroke-dashoffset" from="0" to="-164" dur="7s" repeatCount="indefinite"/>
-  </path>
-  <circle cx="62" cy="196" r="4" fill="#D5A04A">
-    <animate attributeName="cx" values="62;1138;62" dur="9s" repeatCount="indefinite"/>
-  </circle>
 
   <g font-family="Arial, 'Microsoft YaHei', sans-serif">
-    <circle cx="222" cy="196" r="29" fill="#17383A"/>
-    <path d="M210 196H234M222 184V208" stroke="#F5F7F4" stroke-width="3" stroke-linecap="round"/>
-    <text x="222" y="244" text-anchor="middle" font-size="14" font-weight="700" fill="#17383A">CareNexus</text>
-    <text x="222" y="263" text-anchor="middle" font-size="12" fill="#60736F">真实业务</text>
+    <rect x="62" y="50" width="8" height="8" rx="2" fill="#D77864"/>
+    <text x="86" y="59" font-size="12" font-weight="700" letter-spacing="1.8" fill="#6A5A4B">Open source / delivery note</text>
+    <text x="62" y="111" font-size="30" font-weight="700" fill="#17383A">从业务问题到可交付系统</text>
+    <text x="62" y="145" font-size="15" fill="#60736F">先把状态说清楚，再让模型参与流程。</text>
 
-    <circle cx="600" cy="196" r="29" fill="#2F7B72"/>
-    <path d="M588 196H612M600 184V208" stroke="#F5F7F4" stroke-width="3" stroke-linecap="round"/>
-    <text x="600" y="244" text-anchor="middle" font-size="14" font-weight="700" fill="#17383A">MinutesTrace</text>
-    <text x="600" y="263" text-anchor="middle" font-size="12" fill="#60736F">证据链路</text>
-
-    <circle cx="978" cy="196" r="29" fill="#D5A04A"/>
-    <path d="M966 188H990V204H966V188ZM970 184H986" stroke="#17383A" stroke-width="2.5" stroke-linejoin="round"/>
-    <text x="978" y="244" text-anchor="middle" font-size="14" font-weight="700" fill="#17383A">Verify &amp; ship</text>
-    <text x="978" y="263" text-anchor="middle" font-size="12" fill="#60736F">可复现交付</text>
+    <path d="M62 184H522" stroke="#D7D2C8" stroke-width="2"/>
+    <path d="M62 184H214" stroke="#2F7B72" stroke-width="4" stroke-linecap="round"/>
+    <text x="62" y="220" font-size="12" fill="#60736F">01 / Build</text>
+    <text x="190" y="220" font-size="12" fill="#60736F">02 / Verify</text>
+    <text x="320" y="220" font-size="12" fill="#60736F">03 / Ship</text>
+    <text x="62" y="255" font-size="14" fill="#17383A">Agent 工作流 · 后端服务 · 产品交付</text>
+    <text x="62" y="280" font-size="12" fill="#8A8175">CareNexus · MinutesTrace · 可复现验证</text>
   </g>
 
-  <g fill="#60736F" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="11">
-    <text x="193" y="161">01 / BUILD</text>
-    <text x="571" y="161">02 / VERIFY</text>
-    <text x="949" y="161">03 / SHIP</text>
+  <!-- one route, three meaningful moments -->
+  <path d="M620 106C720 72 774 72 850 132C902 173 1000 166 1128 228" stroke="#C9D6D1" stroke-width="3" stroke-linecap="round"/>
+  <path d="M620 106C720 72 774 72 850 132C902 173 1000 166 1128 228" stroke="#2F7B72" stroke-width="4" stroke-linecap="round" stroke-dasharray="18 42" opacity=".84">
+    <animate attributeName="stroke-dashoffset" from="0" to="-120" dur="6.5s" repeatCount="indefinite"/>
+  </path>
+  <circle r="5" fill="#D77864">
+    <animateMotion dur="8s" repeatCount="indefinite" path="M620 106C720 72 774 72 850 132C902 173 1000 166 1128 228"/>
+  </circle>
+
+  <g>
+    <rect x="620" y="66" width="206" height="76" rx="14" fill="#17383A"/>
+    <rect x="642" y="88" width="9" height="32" rx="4" fill="#D77864"/>
+    <text x="669" y="97" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="11" letter-spacing="1.4" fill="#BFD4CE">01 / PATIENT FLOW</text>
+    <text x="669" y="120" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700" fill="#FBFAF7">CareNexus</text>
+    <circle cx="795" cy="104" r="5" fill="#D5A04A"/>
+  </g>
+
+  <g>
+    <rect x="850" y="108" width="206" height="76" rx="14" fill="#FFFFFF" stroke="#D6DDD8" stroke-width="2"/>
+    <rect x="872" y="130" width="9" height="32" rx="4" fill="#5D83A6"/>
+    <text x="899" y="139" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="11" letter-spacing="1.4" fill="#60736F">02 / EVIDENCE CHAIN</text>
+    <text x="899" y="162" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700" fill="#17383A">MinutesTrace</text>
+    <circle cx="1022" cy="146" r="5" fill="#2F7B72"/>
+  </g>
+
+  <g>
+    <rect x="932" y="204" width="206" height="76" rx="14" fill="#E7EEE9" stroke="#CBDCD4" stroke-width="2"/>
+    <rect x="954" y="226" width="9" height="32" rx="4" fill="#D5A04A"/>
+    <text x="981" y="235" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="11" letter-spacing="1.4" fill="#60736F">03 / DELIVERY GATE</text>
+    <text x="981" y="258" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700" fill="#17383A">Verify &amp; ship</text>
+    <circle cx="1104" cy="242" r="5" fill="#D77864"/>
+  </g>
+
+  <g fill="#8A8175" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="11">
+    <text x="620" y="302">clear states</text>
+    <text x="830" y="302">controlled tools</text>
+    <text x="1036" y="302">traceable results</text>
   </g>
 </svg>
