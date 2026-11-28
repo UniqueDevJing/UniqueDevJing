@@ -31,6 +31,10 @@
   ship        : test locally → verify in browser → deploy with rollback
 ```
 
+<p align="center">
+  <img src="./assets/open-source-flow.svg" alt="Projects flow into releases and documentation" width="100%" />
+</p>
+
 ## 项目索引
 
 ### 01 · CareNexus
