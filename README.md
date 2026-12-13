@@ -35,8 +35,8 @@
         </a>
       </p>
       <p>
-        <sub><b>Core</b>：Java 21 · Spring Boot 3.5 · LangChain4j 1.15 · FastAPI · LangGraph</sub><br />
-        <sub><b>UI &amp; QA</b>：React 19 · TypeScript · Tailwind CSS v4 · shadcn/ui · Playwright</sub>
+        <b>Core</b>：Java 21 · Spring Boot 3.5 · LangChain4j 1.15 · FastAPI · LangGraph<br />
+        <b>UI &amp; QA</b>：React 19 · TypeScript · Tailwind CSS v4 · shadcn/ui · Playwright
       </p>
     </td>
   </tr>
@@ -50,14 +50,14 @@
       <h3>01 · <a href="https://github.com/UniqueDevJing/CareNexus">CareNexus</a></h3>
       <p><b>智慧医疗多角色临床协同与分诊 Agent 系统</b></p>
       <p>覆盖 AI 预问诊（SSE 步骤流）、危急红旗硬拦截、RRF 循证指南召回、7 日分时段排班与候补唤醒、医生三栏接诊与交叉过敏拦截、HL7 FHIR R4 模拟网关。</p>
-      <p><sub><code>Java 21</code> <code>Spring Boot 3.5</code> <code>LangChain4j</code> <code>React 19</code> <code>Tailwind v4</code> <code>MySQL</code></sub></p>
+      <p><code>Java 21</code> <code>Spring Boot 3.5</code> <code>LangChain4j</code> <code>React 19</code> <code>Tailwind v4</code> <code>MySQL</code></p>
       <p><a href="https://github.com/UniqueDevJing/CareNexus">Repository</a> · <a href="http://182.92.240.104/CareNexus/">Live Demo</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>02 · <a href="https://github.com/UniqueDevJing/minutestrace">MinutesTrace</a></h3>
       <p><b>证据链可追溯的会议资料与纪要协同工作台</b></p>
       <p>实现资料导入、异步状态机、转写片段与时间戳映射、结论证据回溯、人工审批边界、失败重试与版本管理，确保每条 AI 纪要结论可复核。</p>
-      <p><sub><code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>SQLAlchemy</code> <code>TypeScript</code></sub></p>
+      <p><code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>SQLAlchemy</code> <code>TypeScript</code></p>
       <p><a href="https://github.com/UniqueDevJing/minutestrace">Repository</a></p>
     </td>
   </tr>
@@ -69,21 +69,21 @@
   <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/UniqueDevJing/ai-cost-sentinel">ai-cost-sentinel</a></b><br />
-      <sub>轻量级 LLM API 成本监控代理，一行 <code>base_url</code> 接入透明追踪 Token 与费用开销。</sub>
+      轻量级 LLM API 成本监控代理，一行 <code>base_url</code> 接入透明追踪 Token 与费用开销。
     </td>
     <td width="50%" valign="top">
       <b><a href="https://github.com/UniqueDevJing/promptslim">promptslim</a></b><br />
-      <sub>中英文 Prompt 冗余检测与智能压缩工具，在每次 API 调用前降低 5–40% Token 消耗。</sub>
+      中英文 Prompt 冗余检测与智能压缩工具，在每次 API 调用前降低 5–40% Token 消耗。
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/UniqueDevJing/CodeCanvas">CodeCanvas</a></b><br />
-      <sub>一句话生成可运行 Web 应用：五阶段状态机 + 自检修复闭环 + 上下文按需注入。</sub>
+      一句话生成可运行 Web 应用：五阶段状态机 + 自检修复闭环 + 上下文按需注入。
     </td>
     <td width="50%" valign="top">
       <b><a href="https://github.com/UniqueDevJing/Mira">Mira</a></b><br />
-      <sub>基于 RAG 与数字校验护栏的可信问答系统，支持多模态输入与结论溯源。</sub>
+      基于 RAG 与数字校验护栏的可信问答系统，支持多模态输入与结论溯源。
     </td>
   </tr>
 </table>
@@ -91,8 +91,8 @@
 ## Activity & Metrics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=UniqueDevJing&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" alt="UniqueDevJing GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UniqueDevJing&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e" alt="Top Languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=UniqueDevJing&show_icons=true&hide_rank=true&hide=issues,contribs&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" alt="UniqueDevJing GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UniqueDevJing&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e" alt="Top Languages" width="48%" />
 </div>
 
 <div align="center">
