@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" height="100%" role="img" aria-label="UniqueDevJing Hero Banner Light">
+  <defs>
+    <pattern id="dot-grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#d0d7de" opacity="0.85" />
+    </pattern>
+    <linearGradient id="accent-grad-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da" />
+      <stop offset="55%" stop-color="#8250df" />
+      <stop offset="100%" stop-color="#1a7f37" />
+    </linearGradient>
+    <radialGradient id="glow-light" cx="78%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.10" />
+      <stop offset="60%" stop-color="#8250df" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#f6f8fa" stop-opacity="0" />
+    </radialGradient>
+    <path id="flow-1-l" d="M 755 95 C 820 95, 835 140, 900 140" />
+    <path id="flow-2-l" d="M 755 185 C 820 185, 835 140, 900 140" />
+    <path id="flow-3-l" d="M 900 140 C 965 140, 985 140, 1055 140" />
+    <style>
+      .title { font: 700 34px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; letter-spacing: -0.5px; }
+      .sub { font: 500 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #59636e; }
+      .mono { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.6px; }
+      .chip-bg { fill: #ffffff; stroke: #d0d7de; stroke-width: 1; }
+      .chip-txt { font: 500 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #24292f; }
+      .node-box { fill: #ffffff; stroke: #d0d7de; stroke-width: 1.2; }
+      .node-txt { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #1f2328; }
+      .wire { fill: none; stroke: #d0d7de; stroke-width: 1.6; }
+      .wire-glow { fill: none; stroke: url(#accent-grad-light); stroke-width: 1.8; stroke-dasharray: 6 6; animation: dash 14s linear infinite; opacity: 0.85; }
+      .pulse { animation: pulse-ring 2.8s ease-in-out infinite; transform-origin: center; }
+      .fade-in { animation: fade-up 0.8s ease-out both; }
+      @keyframes dash { to { stroke-dashoffset: -120; } }
+      @keyframes pulse-ring { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+      @keyframes fade-up { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="280" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+  <rect width="1200" height="280" rx="14" fill="url(#dot-grid-light)" />
+  <rect width="1200" height="280" rx="14" fill="url(#glow-light)" />
+
+  <g class="fade-in" transform="translate(52, 50)">
+    <rect x="0" y="0" width="292" height="26" rx="13" fill="#0969da" fill-opacity="0.09" stroke="#0969da" stroke-opacity="0.35" />
+    <circle cx="15" cy="13" r="4" fill="#1a7f37" class="pulse" />
+    <text x="27" y="17" class="mono" fill="#0969da">AI AGENT ARCHITECT · FULL-STACK</text>
+
+    <text x="0" y="72" class="title">胡景晟 · UniqueDevJing</text>
+    <text x="0" y="102" class="sub">Controlled ReAct Agents · Evidence-Backed RAG · Production Systems</text>
+
+    <g transform="translate(0, 134)">
+      <rect x="0" y="0" width="76" height="28" rx="6" class="chip-bg" />
+      <text x="38" y="18" text-anchor="middle" class="chip-txt">Java 21</text>
+
+      <rect x="86" y="0" width="102" height="28" rx="6" class="chip-bg" />
+      <text x="137" y="18" text-anchor="middle" class="chip-txt">Spring Boot</text>
+
+      <rect x="198" y="0" width="104" height="28" rx="6" class="chip-bg" />
+      <text x="250" y="18" text-anchor="middle" class="chip-txt">LangChain4j</text>
+
+      <rect x="312" y="0" width="72" height="28" rx="6" class="chip-bg" />
+      <text x="348" y="18" text-anchor="middle" class="chip-txt">Python</text>
+
+      <rect x="394" y="0" width="78" height="28" rx="6" class="chip-bg" />
+      <text x="433" y="18" text-anchor="middle" class="chip-txt">FastAPI</text>
+
+      <rect x="482" y="0" width="84" height="28" rx="6" class="chip-bg" />
+      <text x="524" y="18" text-anchor="middle" class="chip-txt">React 19</text>
+    </g>
+  </g>
+
+  <g>
+    <use href="#flow-1-l" class="wire" />
+    <use href="#flow-2-l" class="wire" />
+    <use href="#flow-3-l" class="wire" />
+    <use href="#flow-1-l" class="wire-glow" />
+    <use href="#flow-2-l" class="wire-glow" />
+    <use href="#flow-3-l" class="wire-glow" />
+
+    <circle r="3.5" fill="#0969da">
+      <animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#flow-1-l" /></animateMotion>
+    </circle>
+    <circle r="3.5" fill="#8250df">
+      <animateMotion dur="3.1s" repeatCount="indefinite"><mpath href="#flow-2-l" /></animateMotion>
+    </circle>
+    <circle r="3.5" fill="#1a7f37">
+      <animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#flow-3-l" /></animateMotion>
+    </circle>
+
+    <rect x="655" y="75" width="100" height="40" rx="8" class="node-box" />
+    <circle cx="671" cy="95" r="4" fill="#0969da" class="pulse" />
+    <text x="683" y="99" class="node-txt">HYBRID RAG</text>
+
+    <rect x="655" y="165" width="100" height="40" rx="8" class="node-box" />
+    <circle cx="671" cy="185" r="4" fill="#8250df" class="pulse" />
+    <text x="683" y="189" class="node-txt">GUARDRAILS</text>
+
+    <rect x="850" y="118" width="100" height="44" rx="8" class="node-box" stroke="#0969da" />
+    <circle cx="866" cy="140" r="4" fill="#0969da" class="pulse" />
+    <text x="878" y="144" class="node-txt">REACT LOOP</text>
+
+    <rect x="1055" y="118" width="104" height="44" rx="8" class="node-box" stroke="#1a7f37" />
+    <circle cx="1071" cy="140" r="4" fill="#1a7f37" class="pulse" />
+    <text x="1083" y="144" class="node-txt">VERIFIED</text>
+  </g>
+</svg>
