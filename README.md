@@ -104,7 +104,11 @@
 ## Activity & Metrics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=UniqueDevJing&show_icons=true&hide_rank=true&hide=issues,contribs&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" alt="UniqueDevJing GitHub Stats" width="48%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img src="./assets/stats-light.svg" alt="UniqueDevJing GitHub Stats" width="48%" />
+  </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/agent-stack-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/agent-stack-light.svg" />
