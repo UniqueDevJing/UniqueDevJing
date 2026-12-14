@@ -99,8 +99,7 @@
 | :--- | :--- | :--- | :--- |
 | `e2b-dev/awesome-ai-agents` | [#2315](https://github.com/e2b-dev/awesome-ai-agents/pull/2315) | 收录 CareNexus（临床 AI 分诊与可控 ReAct 护栏系统） | `Open · CLA Signed` |
 | `langchain4j/awesome-langchain4j` | [#36](https://github.com/langchain4j/awesome-langchain4j/pull/36) | 收录 CareNexus（LangChain4j 医疗多智能体实践） | `Open` |
-| `UniqueDevJing/CareNexus` | [#1](https://github.com/UniqueDevJing/CareNexus/pull/1) – [#6](https://github.com/UniqueDevJing/CareNexus/pull/6) | 临床红旗护栏、鉴权加固、异常兜底与 E2E 质检修复 | `Merged` |
-| `UniqueDevJing/triagent` | [#1](https://github.com/UniqueDevJing/triagent/pull/1) – [#2](https://github.com/UniqueDevJing/triagent/pull/2) | 多智能体分诊引擎工程化改造、CI 强化与架构升级 | `Merged` |
+| `UniqueDevJing/CareNexus` | [#1](https://github.com/UniqueDevJing/CareNexus/pull/1) – [#9](https://github.com/UniqueDevJing/CareNexus/pull/9) | 临床红旗护栏、鉴权加固、版本化迁移与无障碍质检修复 | `Merged` |
 
 ## Activity & Metrics
 
