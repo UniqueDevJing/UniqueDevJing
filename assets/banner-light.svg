@@ -41,29 +41,26 @@
   <g class="fade-in" transform="translate(52, 50)">
     <rect x="0" y="0" width="292" height="26" rx="13" fill="#0969da" fill-opacity="0.09" stroke="#0969da" stroke-opacity="0.35" />
     <circle cx="15" cy="13" r="4" fill="#1a7f37" class="pulse" />
-    <text x="27" y="17" class="mono" fill="#0969da">AI AGENT ARCHITECT · FULL-STACK</text>
+    <text x="27" y="17" class="mono" fill="#0969da">AI APPLICATION &amp; AGENT ENGINEER · HPU</text>
 
     <text x="0" y="72" class="title">胡景晟 · UniqueDevJing</text>
-    <text x="0" y="102" class="sub">Controlled ReAct Agents · Evidence-Backed RAG · Production Systems</text>
+    <text x="0" y="102" class="sub">Multi-Agent Orchestration · Hybrid RAG · Context Engineering · Guardrails &amp; Evals</text>
 
     <g transform="translate(0, 134)">
-      <rect x="0" y="0" width="76" height="28" rx="6" class="chip-bg" />
-      <text x="38" y="18" text-anchor="middle" class="chip-txt">Java 21</text>
+      <rect x="0" y="0" width="94" height="28" rx="6" class="chip-bg" />
+      <text x="47" y="18" text-anchor="middle" class="chip-txt">LangGraph</text>
 
-      <rect x="86" y="0" width="102" height="28" rx="6" class="chip-bg" />
-      <text x="137" y="18" text-anchor="middle" class="chip-txt">Spring Boot</text>
+      <rect x="104" y="0" width="106" height="28" rx="6" class="chip-bg" />
+      <text x="157" y="18" text-anchor="middle" class="chip-txt">LangChain4j</text>
 
-      <rect x="198" y="0" width="104" height="28" rx="6" class="chip-bg" />
-      <text x="250" y="18" text-anchor="middle" class="chip-txt">LangChain4j</text>
+      <rect x="220" y="0" width="102" height="28" rx="6" class="chip-bg" />
+      <text x="271" y="18" text-anchor="middle" class="chip-txt">Hybrid RAG</text>
 
-      <rect x="312" y="0" width="72" height="28" rx="6" class="chip-bg" />
-      <text x="348" y="18" text-anchor="middle" class="chip-txt">Python</text>
+      <rect x="332" y="0" width="98" height="28" rx="6" class="chip-bg" />
+      <text x="381" y="18" text-anchor="middle" class="chip-txt">MCP / Tools</text>
 
-      <rect x="394" y="0" width="78" height="28" rx="6" class="chip-bg" />
-      <text x="433" y="18" text-anchor="middle" class="chip-txt">FastAPI</text>
-
-      <rect x="482" y="0" width="84" height="28" rx="6" class="chip-bg" />
-      <text x="524" y="18" text-anchor="middle" class="chip-txt">React 19</text>
+      <rect x="440" y="0" width="114" height="28" rx="6" class="chip-bg" />
+      <text x="497" y="18" text-anchor="middle" class="chip-txt">Evals &amp; Trace</text>
     </g>
   </g>
 
