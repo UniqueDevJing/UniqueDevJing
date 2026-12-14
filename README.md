@@ -97,7 +97,11 @@
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=UniqueDevJing&show_icons=true&hide_rank=true&hide=issues,contribs&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" alt="UniqueDevJing GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UniqueDevJing&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e" alt="Top Languages" width="48%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/agent-stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/agent-stack-light.svg" />
+    <img src="./assets/agent-stack-light.svg" alt="Core AI & Agent Stack" width="48%" />
+  </picture>
 </div>
 
 <div align="center">
