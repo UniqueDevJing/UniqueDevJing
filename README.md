@@ -56,7 +56,7 @@
       <p><b>高可靠多角色临床分诊智能体（ReAct + Hybrid RAG + 护栏）</b></p>
       <p>采用“生成与控制分离”设计：两阶段受控 ReAct 循环、否定词感知症状记忆账本、RRF 临床指南溯源、4 秒 SSE 首字看门狗，以及 Golden Eval 自动化回归与 Agent 瀑布流可观测台。</p>
       <p><code>LangChain4j</code> <code>ReAct</code> <code>Hybrid RAG</code> <code>Guardrails</code> <code>SSE</code> <code>Golden Eval</code></p>
-      <p><a href="https://github.com/UniqueDevJing/CareNexus">Repository</a> · <a href="http://182.92.240.104/CareNexus/">Live Demo</a></p>
+      <p><a href="https://github.com/UniqueDevJing/CareNexus">Repository</a> · <a href="http://182.92.240.104/CareNexus/">Live System</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>02 · <a href="https://github.com/UniqueDevJing/minutestrace">MinutesTrace</a></h3>
