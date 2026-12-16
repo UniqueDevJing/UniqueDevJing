@@ -84,11 +84,11 @@
   <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/UniqueDevJing/promptslim">promptslim</a></b><br />
-      中英文 Prompt 冗余检测与智能压缩工具，在 API 调用前降低 5–40% Token 消耗。
+      支持 Prefix-Safe KV 缓存保护与 Tool JSON 紧凑打包的 Prompt 瘦身工具（附保护区掩码与净收益回退闸门）。
     </td>
     <td width="50%" valign="top">
       <b><a href="https://github.com/UniqueDevJing/ai-cost-sentinel">ai-cost-sentinel</a></b><br />
-      轻量级 LLM FinOps 成本监控代理，一行 <code>base_url</code> 接入透明追踪多模型 Token 与费用开销。
+      轻量级 LLM FinOps 网关，一行 <code>base_url</code> 接入，支持 LiteLLM 定价同步、缓存折扣计费、TTFT/业务归因与 Agent 死循环熔断。
     </td>
   </tr>
 </table>
