@@ -59,11 +59,11 @@
       <p><a href="https://github.com/UniqueDevJing/CareNexus">Repository</a> · <a href="http://182.92.240.104/CareNexus/">Live System</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>02 · <a href="https://github.com/UniqueDevJing/minutestrace">MinutesTrace</a></h3>
-      <p><b>证据链可追溯的多阶段会议协同智能体（LangGraph）</b></p>
-      <p>基于 LangGraph 异步状态机实现文档解析、转写片段时间戳映射、结论证据反向溯源、人工审批边界（HITL）与失败自动重试，确保每条 AI 纪要结论可审计。</p>
-      <p><code>Python</code> <code>LangGraph</code> <code>FastAPI</code> <code>Evidence Trace</code> <code>HITL</code></p>
-      <p><a href="https://github.com/UniqueDevJing/minutestrace">Repository</a></p>
+      <h3>02 · <a href="https://github.com/UniqueDevJing/AgentGate">AgentGate</a></h3>
+      <p><b>通用 AI 智能体红队对抗、轨迹回放与 CI/CD 回归门禁平台</b></p>
+      <p>面向任意 HTTP/SSE/MCP Agent 的自动化安检门：支持多轮对抗变异（Prompt 注入/施压）、确定性工具轨迹断言、跨租户越权检测、A/B 版本漂移对比，以及 GitHub Actions PR 自动评论与致命回归阻断。</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>Red-Teaming</code> <code>Trajectory Diff</code> <code>CI Gate</code></p>
+      <p><a href="https://github.com/UniqueDevJing/AgentGate">Repository</a> · <a href="https://github.com/UniqueDevJing/AgentGate/pull/1">Live PR Gate Demo</a></p>
     </td>
   </tr>
 </table>
@@ -89,6 +89,12 @@
     <td width="50%" valign="top">
       <b><a href="https://github.com/UniqueDevJing/ai-cost-sentinel">ai-cost-sentinel</a></b><br />
       轻量级 LLM FinOps 网关，一行 <code>base_url</code> 接入，支持 LiteLLM 定价同步、缓存折扣计费、TTFT/业务归因与 Agent 死循环熔断。
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <b><a href="https://github.com/UniqueDevJing/minutestrace">MinutesTrace</a></b><br />
+      证据链可追溯的多阶段会议协同智能体：支持双栏纪要工作台、逐字稿时间戳反向溯源、行内行动项编辑、说话人合并、人工审批边界（HITL）与安全审计治理。
     </td>
   </tr>
 </table>
