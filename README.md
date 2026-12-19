@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -63,7 +63,7 @@
       <p><b>通用 AI 智能体红队对抗、轨迹回放与 CI/CD 回归门禁平台</b></p>
       <p>面向任意 HTTP/SSE/MCP Agent 的自动化安检门：支持多轮对抗变异（Prompt 注入/施压）、确定性工具轨迹断言、跨租户越权检测、A/B 版本漂移对比，以及 GitHub Actions PR 自动评论与致命回归阻断。</p>
       <p><code>Python</code> <code>FastAPI</code> <code>Red-Teaming</code> <code>Trajectory Diff</code> <code>CI Gate</code></p>
-      <p><a href="https://github.com/UniqueDevJing/AgentGate">Repository</a> · <a href="https://github.com/UniqueDevJing/AgentGate/pull/1">Live PR Gate Demo</a></p>
+      <p><a href="https://github.com/UniqueDevJing/AgentGate">Repository</a> · <a href="http://182.92.240.104/agentgate/">Live Console</a> · <a href="https://github.com/UniqueDevJing/AgentGate/pull/1">PR Gate Demo</a></p>
     </td>
   </tr>
 </table>
