@@ -59,11 +59,11 @@
       <p><a href="https://github.com/UniqueDevJing/CareNexus">Repository</a> · <a href="http://182.92.240.104/CareNexus/">Live System</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>02 · <a href="https://github.com/UniqueDevJing/AgentGate">AgentGate</a></h3>
-      <p><b>通用 AI 智能体红队对抗、轨迹回放与 CI/CD 回归门禁平台</b></p>
-      <p>面向任意 HTTP/SSE/MCP Agent 的自动化安检门：支持多轮对抗变异（Prompt 注入/施压）、确定性工具轨迹断言、跨租户越权检测、A/B 版本漂移对比，以及 GitHub Actions PR 自动评论与致命回归阻断。</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>Red-Teaming</code> <code>Trajectory Diff</code> <code>CI Gate</code></p>
-      <p><a href="https://github.com/UniqueDevJing/AgentGate">Repository</a> · <a href="http://182.92.240.104/agentgate/">Live Console</a> · <a href="https://github.com/UniqueDevJing/AgentGate/pull/1">PR Gate Demo</a></p>
+      <h3>02 · <a href="https://github.com/UniqueDevJing/TraceOps">TraceOps</a></h3>
+      <p><b>事件驱动的 AI SRE 故障排查与根因分析智能体</b></p>
+      <p>面向研发运维的事件驱动异步调查平台：支持 Alertmanager 告警去重聚合、带输出预算与自动脱敏的只读 MCP 工具链、PAVE 因果传播路径校验（防下游受害误判）、一次性 HITL 审批门，以及内置 Fault Arena 故障靶场量化基准。</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>MCP</code> <code>AIOps</code> <code>PAVE Causality</code> <code>HITL</code></p>
+      <p><a href="https://github.com/UniqueDevJing/TraceOps">Repository</a></p>
     </td>
   </tr>
 </table>
@@ -92,9 +92,13 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <b><a href="https://github.com/UniqueDevJing/minutestrace">MinutesTrace</a></b><br />
       证据链可追溯的多阶段会议协同智能体：支持双栏纪要工作台、逐字稿时间戳反向溯源、行内行动项编辑、说话人合并、人工审批边界（HITL）与安全审计治理。
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/UniqueDevJing/AgentGate">AgentGate</a></b><br />
+      通用 AI Agent 红队对抗、轨迹回放与 CI 回归门禁平台：支持 SQLite 历史 Diff、<code>pass@k</code>/<code>pass^k</code> 抖动检测、OpenAI/MCP Adapter 与间接提示注入红队（<a href="http://182.92.240.104/agentgate/">Live Console</a> · <a href="https://github.com/UniqueDevJing/AgentGate/pull/1">PR Gate Demo</a>）。
     </td>
   </tr>
 </table>
