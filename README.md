@@ -146,6 +146,7 @@
     <img src="./assets/agent-stack-light.svg" alt="Core AI & Agent Stack" width="48%" />
   </picture>
 </div>
+ <!-- -->
 
 <div align="center">
   <picture>
