@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="218" viewBox="0 0 880 218" fill="none" role="img" aria-label="AI Agent Engineering Ecosystem Matrix">
+  <style>
+    .hdr { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Ubuntu, sans-serif; fill: #1f2328; letter-spacing: 0.4px; }
+    .sub { font: 500 11px "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; fill: #57606a; }
+    .chip { font: 600 11px "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .tag { font: 500 10.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Ubuntu, sans-serif; fill: #424a53; }
+    .card { fill: #ffffff; stroke: #d0d7de; stroke-width: 1; }
+  </style>
+
+  <!-- Card 1: Orchestration & Control -->
+  <rect x="4" y="8" width="208" height="202" rx="10" class="card" />
+  <rect x="4" y="8" width="208" height="4" rx="2" fill="#0969da" />
+  <text x="20" y="34" class="hdr">Orchestration</text>
+  <text x="20" y="51" class="sub">01 · Control Plane</text>
+  <rect x="20" y="68" width="176" height="28" rx="6" fill="#f6f8fa" stroke="#54aeff" stroke-width="0.9" />
+  <text x="30" y="86" class="chip" fill="#0969da">CareNexus</text>
+  <text x="108" y="86" class="tag">ReAct · Triage</text>
+  <rect x="20" y="106" width="176" height="28" rx="6" fill="#f6f8fa" stroke="#54aeff" stroke-width="0.9" />
+  <text x="30" y="124" class="chip" fill="#0969da">TraceOps</text>
+  <text x="102" y="124" class="tag">SSE · Parallel</text>
+  <rect x="20" y="144" width="176" height="28" rx="6" fill="#f6f8fa" stroke="#54aeff" stroke-width="0.9" />
+  <text x="30" y="162" class="chip" fill="#0969da">CodeCanvas</text>
+  <text x="114" y="162" class="tag">5-Stage Heal</text>
+  <text x="20" y="195" class="sub">LangGraph · LangChain4j · MCP</text>
+
+  <!-- Card 2: RAG & Context Engineering -->
+  <rect x="225" y="8" width="208" height="202" rx="10" class="card" />
+  <rect x="225" y="8" width="208" height="4" rx="2" fill="#1a7f37" />
+  <text x="241" y="34" class="hdr">RAG &amp; Context</text>
+  <text x="241" y="51" class="sub">02 · Grounding Layer</text>
+  <rect x="241" y="68" width="176" height="28" rx="6" fill="#f6f8fa" stroke="#4ac26b" stroke-width="0.9" />
+  <text x="251" y="86" class="chip" fill="#1a7f37">Mira</text>
+  <text x="294" y="86" class="tag">Hybrid · Citation</text>
+  <rect x="241" y="106" width="176" height="28" rx="6" fill="#f6f8fa" stroke="#4ac26b" stroke-width="0.9" />
+  <text x="251" y="124" class="chip" fill="#1a7f37">CodeCanvas</text>
+  <text x="334" y="124" class="tag">RepoMap PR</text>
+  <rect x="241" y="144" width="176" height="28" rx="6" fill="#f6f8fa" stroke="#4ac26b" stroke-width="0.9" />
+  <text x="251" y="162" class="chip" fill="#1a7f37">promptslim</text>
+  <text x="332" y="162" class="tag">Prefix-Safe</text>
+  <text x="241" y="195" class="sub">LanceDB · BM25 · PageRank</text>
+
+  <!-- Card 3: Guardrails & HITL -->
+  <rect x="446" y="8" width="208" height="202" rx="10" class="card" />
+  <rect x="446" y="8" width="208" height="4" rx="2" fill="#9a6700" />
+  <text x="462" y="34" class="hdr">Safety &amp; HITL</text>
+  <text x="462" y="51" class="sub">03 · Deterministic Gates</text>
+  <rect x="462" y="68" width="176" height="28" rx="6" fill="#f6f8fa" stroke="#d4a72c" stroke-width="0.9" />
+  <text x="472" y="86" class="chip" fill="#9a6700">Mira</text>
+  <text x="515" y="86" class="tag">AST FinGuard 29/29</text>
+  <rect x="462" y="106" width="176" height="28" rx="6" fill="#f6f8fa" stroke="#d4a72c" stroke-width="0.9" />
+  <text x="472" y="124" class="chip" fill="#9a6700">TraceOps</text>
+  <text x="542" y="124" class="tag">PAVE · RO-MCP</text>
+  <rect x="462" y="144" width="176" height="28" rx="6" fill="#f6f8fa" stroke="#d4a72c" stroke-width="0.9" />
+  <text x="472" y="162" class="chip" fill="#9a6700">MinutesTrace</text>
+  <text x="568" y="162" class="tag">HITL Audit</text>
+  <text x="462" y="195" class="sub">Fail-Closed · Polarity · RBAC</text>
+
+  <!-- Card 4: Evals, Trace & FinOps -->
+  <rect x="667" y="8" width="208" height="202" rx="10" class="card" />
+  <rect x="667" y="8" width="208" height="4" rx="2" fill="#8250df" />
+  <text x="683" y="34" class="hdr">Eval &amp; FinOps</text>
+  <text x="683" y="51" class="sub">04 · Verify &amp; Optimize</text>
+  <rect x="683" y="68" width="176" height="28" rx="6" fill="#f6f8fa" stroke="#a475f9" stroke-width="0.9" />
+  <text x="693" y="86" class="chip" fill="#8250df">AgentGate</text>
+  <text x="768" y="86" class="tag">Red-Team CI</text>
+  <rect x="683" y="106" width="176" height="28" rx="6" fill="#f6f8fa" stroke="#a475f9" stroke-width="0.9" />
+  <text x="693" y="124" class="chip" fill="#8250df">cost-sentinel</text>
+  <text x="795" y="124" class="tag">TTFT · Cap</text>
+  <rect x="683" y="144" width="176" height="28" rx="6" fill="#f6f8fa" stroke="#a475f9" stroke-width="0.9" />
+  <text x="693" y="162" class="chip" fill="#8250df">CodeCanvas</text>
+  <text x="776" y="162" class="tag">Route Replay</text>
+  <text x="683" y="195" class="sub">SonarCloud · Fault Arena · OTEL</text>
+</svg>
