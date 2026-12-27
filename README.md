@@ -23,6 +23,21 @@
 
 ---
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img src="./assets/stats-light.svg" alt="UniqueDevJing GitHub Stats" width="48%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/agent-stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/agent-stack-light.svg" />
+    <img src="./assets/agent-stack-light.svg" alt="Core AI & Agent Stack" width="48%" />
+  </picture>
+</div>
+
+---
+
 <table>
   <tr>
     <td width="52%" valign="top">
@@ -132,21 +147,7 @@
 | `UniqueDevJing/CodeCanvas` | [#4](https://github.com/UniqueDevJing/CodeCanvas/pull/4) – [#5](https://github.com/UniqueDevJing/CodeCanvas/pull/5) | PageRank Repo Map、跨文件契约校验、JSONL 路由成本台账离线回测 | `Merged` |
 | `UniqueDevJing/CareNexus` | [#1](https://github.com/UniqueDevJing/CareNexus/pull/1) – [#28](https://github.com/UniqueDevJing/CareNexus/pull/28) | 临床红旗护栏、鉴权加固、N+1 分页优化、覆盖率门禁与无障碍修复 | `Merged` |
 
-## Activity & Metrics
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-    <img src="./assets/stats-light.svg" alt="UniqueDevJing GitHub Stats" width="48%" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/agent-stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/agent-stack-light.svg" />
-    <img src="./assets/agent-stack-light.svg" alt="Core AI & Agent Stack" width="48%" />
-  </picture>
-</div>
- <!-- -->
+## Contribution Activity
 
 <div align="center">
   <picture>
